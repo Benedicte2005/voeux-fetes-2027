@@ -302,11 +302,12 @@
             if (!isPlaying) startMusic();
         }
 
-        function shareWhatsApp() {
+                function shareWhatsApp() {
             const message = "🎁✨ *" + currentName + "* t'a envoyé une carte musicale spéciale ! Ouvre vite ici 👇\n" + shareUrl;
-            const waUrl = "https://whatsapp.com" + "/send?text=" + encodeURIComponent(message);
-            window.open(waUrl, '_blank');
+            const waDomain = "https://wa.me";
+            window.location.href = waDomain + "?text=" + encodeURIComponent(message);
         }
+
 
         function shareFacebook() {
             const fbUrl = "https://facebook.com" + "/sharer/sharer.php?u=" + encodeURIComponent(shareUrl);
